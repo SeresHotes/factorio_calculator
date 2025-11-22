@@ -1,0 +1,33 @@
+params:
+  - iron_ore
+  - copper_ore
+target:
+  logistic_science_pack: 60
+recipees:
+  gear:
+    iron_plate: 2
+  belt:
+    output:
+      belt: 2
+    input:
+      iron_gear: 1
+      iron_plate: 1
+  iron_plate:
+    iron_ore: 1
+  copper_plate:
+    copper_ore: 1
+  copper_wire:
+    output:
+      copper_wire: 2
+    input:
+      copper_plate: 1
+  green_circuit:
+    copper_wire: 3
+    iron_plate: 1
+  inserter:
+    green_circuit: 1
+    gear: 1
+    iron_plate: 1
+  logistic_science_pack:
+    inserter: 1
+    belt: 1
